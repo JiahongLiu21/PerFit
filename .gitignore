@@ -2,6 +2,7 @@ __pycache__/
 *.pyc
 runs/
 outputs/
+output/
 .hf_cache/
 .hf_eval_cache/
 .cache_hf_modules/
