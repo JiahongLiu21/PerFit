@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+runs/
+outputs/
+.hf_cache/
+.hf_eval_cache/
+.cache_hf_modules/
+previous_log/

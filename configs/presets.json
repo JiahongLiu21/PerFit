@@ -1,0 +1,35 @@
+{
+  "movie_tagging": {
+    "model_path": "",
+    "low_rank_dimension": 32,
+    "user_low_rank_dimension": 4,
+    "intervene_layer": "14;15",
+    "positions": "f7+l7",
+    "stage2_max_epoch": 4,
+    "share_weights": true,
+    "update_local": 1,
+    "use_alpha": 0
+  },
+  "news_categorize": {
+    "model_path": "",
+    "low_rank_dimension": 16,
+    "user_low_rank_dimension": 32,
+    "intervene_layer": "14;15;16",
+    "positions": "f7+l7",
+    "stage2_max_epoch": 6,
+    "share_weights": true,
+    "update_local": 1,
+    "use_alpha": 0
+  },
+  "news_headline": {
+    "model_path": "",
+    "low_rank_dimension": 32,
+    "user_low_rank_dimension": 4,
+    "intervene_layer": "14;15;16",
+    "positions": "l7",
+    "stage2_max_epoch": 4,
+    "share_weights": true,
+    "update_local": 1,
+    "use_alpha": 0
+  }
+}
