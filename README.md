@@ -1,4 +1,4 @@
-<h1><img src="assets/figures/icon.png" alt="PerFit icon" width="36" style="vertical-align:middle; margin-right:10px;" />PerFit: Exploring Personalization Shifts in Representation Space of LLMs</h1>
+<h1 align="center"><img src="assets/figures/icon.png" alt="PerFit icon" width="36" style="vertical-align:middle; margin-right:14px;" />PerFit: Exploring Personalization Shifts in Representation Space of LLMs</h1>
 
 [![Homepage](https://img.shields.io/badge/Homepage-PerFit-D84315)](https://personalizedllm.github.io/papers/perfit/) [![Paper](https://img.shields.io/badge/Paper-PerFit-blue)](https://openreview.net/forum?id=Lwn67fk9e1) [![Venue](https://img.shields.io/badge/Venue-ICLR%202026-success)](https://personalizedllm.github.io/papers/perfit/)
 
@@ -21,8 +21,7 @@
 
 > **🛠️ Methodology**
 
-PerFit is a representation-space personalization method for LLMs.  
-Instead of tuning full model parameters, it learns low-rank interventions on hidden states to steer outputs toward user preferences with much lower parameter cost.
+PerFit is a representation-space personalization method for LLMs. Instead of tuning full model parameters, it learns low-rank interventions on hidden states to steer outputs toward user preferences with much lower parameter cost.
 
 PerFit is trained in two stages:
 
